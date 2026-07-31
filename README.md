@@ -5,7 +5,7 @@ Segmentación estratégica de clientes multiformato para una cadena de supermerc
 **Curso:** Fundamentals Dev (Oracle)
 **Lenguaje:** Java 21
 **Técnica:** Clustering — Algoritmo K-Means
-**Autor:** Gabriel
+**Autor:** Freddy
 
 ---
 
